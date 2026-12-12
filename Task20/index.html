@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task20 : Laundry Mart - Laundry Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2 class="logo">Laundry<span>Mart</span></h2>
+
+        <nav class="desktop-menu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+        <div class="user-menu">
+            <span>Username</span>
+            <button id="menu-btn" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="mobile-menu" id="mobile-menu">
+        <button id="close-btn" aria-label="Close menu">&times;</button>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+    </aside>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p class="tagline">FRESHNESS YOU CAN TRUST</p>
+
+                    <h1>
+                        Revitalize Your<br>
+                        Clothes with Expert<br>
+                        <span>Laundry Services!</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        From premium dry cleaning to swift wash and fold,
+                        we deliver care and convenience. Schedule a pickup
+                        and rediscover the freshness of your clothes today!
+                    </p>
+
+                    <a href="#services" class="book-btn">
+                        Book a service today!
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3003/3003984.png"
+                         alt="Laundry service illustration">
+                </div>
+            </div>
+        </section>
+
+        <section class="service-overview">
+            <div class="overview-item">
+                <i class="fa-solid fa-shirt"></i>
+                <div>
+                    <h2>15+</h2>
+                    <p>Laundry Services</p>
+                </div>
+            </div>
+
+            <div class="overview-item">
+                <i class="fa-solid fa-users"></i>
+                <div>
+                    <h2>240+</h2>
+                    <p>Happy Customers</p>
+                </div>
+            </div>
+
+            <div class="overview-item">
+                <i class="fa-solid fa-calendar-check"></i>
+                <div>
+                    <h2>2+</h2>
+                    <p>Years of Experience</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="booking-section" id="services">
+            <div class="section-heading">
+                <p>OUR SERVICES</p>
+                <h2>Choose Your Laundry Services</h2>
+                <span>Select the services you need and book them easily.</span>
+            </div>
+
+            <div class="booking-layout">
+                <div class="services-list">
+                    <div class="service-card">
+                        <div class="service-info">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-soap"></i>
+                            </div>
+                            <div>
+                                <h3>Wash & Fold</h3>
+                                <p>Professional washing and folding</p>
+                                <strong>₹100</strong>
+                            </div>
+                        </div>
+                        <div class="service-actions">
+                            <button class="skip-btn">Remove Now</button>
+                            <button class="add-btn" data-name="Wash & Fold" data-price="100">Add Items</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-info">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-shirt"></i>
+                            </div>
+                            <div>
+                                <h3>Ironing</h3>
+                                <p>Neat and wrinkle-free clothes</p>
+                                <strong>₹50</strong>
+                            </div>
+                        </div>
+                        <div class="service-actions">
+                            <button class="skip-btn">Remove Now</button>
+                            <button class="add-btn" data-name="Ironing" data-price="50">Add Items</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-info">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-water"></i>
+                            </div>
+                            <div>
+                                <h3>Dry Cleaning</h3>
+                                <p>Special care for delicate clothes</p>
+                                <strong>₹200</strong>
+                            </div>
+                        </div>
+                        <div class="service-actions">
+                            <button class="skip-btn">Remove Now</button>
+                            <button class="add-btn" data-name="Dry Cleaning" data-price="200">Add Items</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-info">
+                            <div class="service-icon">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </div>
+                            <div>
+                                <h3>Premium Laundry</h3>
+                                <p>Complete premium clothing care</p>
+                                <strong>₹300</strong>
+                            </div>
+                        </div>
+                        <div class="service-actions">
+                            <button class="skip-btn">Remove Now</button>
+                            <button class="add-btn" data-name="Premium Laundry" data-price="300">Add Items</button>
+                        </div>
+                    </div>
+
+                    <p class="service-note">
+                        <i class="fa-solid fa-circle-info"></i>
+                        Add items to your cart to book a service.
+                    </p>
+                </div>
+
+                <div class="booking-right">
+                    <div class="cart-box">
+                        <h2>Added Items</h2>
+                        <div id="item-list">
+                            <p id="empty-message">No items added yet.</p>
+                        </div>
+
+                        <div class="cart-total">
+                            <span>Total Amount</span>
+                            <strong id="total-amount">₹0</strong>
+                        </div>
+                    </div>
+
+                    <div class="booking-form">
+                        <h2>Book Now</h2>
+                        <p>Enter your details to confirm your booking.</p>
+
+                        <form id="booking-form">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" placeholder="Enter your name" required>
+
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Enter your phone number"
+                                   pattern="[0-9]{10}" maxlength="10" required>
+
+                            <button type="submit" id="book-btn">
+                                Book Now <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+
+                            <p id="booking-message" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quality-section" id="about">
+            <div class="section-heading">
+                <p>WHY CHOOSE US</p>
+                <h2>Quality You Can Count On</h2>
+                <span>We make laundry simple, convenient and reliable.</span>
+            </div>
+
+            <div class="quality-grid">
+                <div class="quality-card">
+                    <i class="fa-solid fa-gem"></i>
+                    <h3>Premium Services</h3>
+                    <p>We take extra care of your clothes with quality cleaning and professional service.</p>
+                </div>
+
+                <div class="quality-card">
+                    <i class="fa-solid fa-headset"></i>
+                    <h3>Quick Support</h3>
+                    <p>Our team is always ready to help with your laundry questions and requests.</p>
+                </div>
+
+                <div class="quality-card">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Timely Delivery</h3>
+                    <p>We value your time and work to deliver your clothes as scheduled.</p>
+                </div>
+
+                <div class="quality-card">
+                    <i class="fa-solid fa-tags"></i>
+                    <h3>Affordable Prices</h3>
+                    <p>Enjoy dependable laundry care at prices that fit your budget.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="newsletter-content">
+                <p>STAY CONNECTED</p>
+                <h2>Subscribe to Our Newsletter</h2>
+                <span>Get updates, special offers and laundry tips directly in your inbox.</span>
+
+                <form id="newsletter-form">
+                    <input type="text" id="newsletter-name" placeholder="Your full name" required>
+                    <input type="email" id="newsletter-email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+
+                <p id="newsletter-message" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2 class="logo">Laundry<span>Mart</span></h2>
+                <p>Making laundry simple, fresh and convenient. We care for your clothes so you can focus on what matters.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Our Services</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Important Links</h3>
+                <a href="#services">Book a Service</a>
+                <a href="#about">Why Choose Us</a>
+                <a href="#contact">FAQs</a>
+                <a href="#contact">Terms of Service</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-envelope"></i> support@laundrymart.com</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+
+                <div class="social-links">
+                    <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Laundry Mart. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
